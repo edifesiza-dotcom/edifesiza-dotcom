@@ -1,0 +1,6 @@
+<svg width="1200" height="110" viewBox="0 0 1200 110" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="fw" x1="0" x2="1"><stop offset="0" stop-color="#1f6feb"/><stop offset="1" stop-color="#a371f7"/></linearGradient></defs>
+          <path fill="url(#fw)" fill-opacity=".35"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 0 H1200 V40 C900 90 300 0 0 60Z;M0 0 H1200 V60 C900 0 300 90 0 40Z;M0 0 H1200 V40 C900 90 300 0 0 60Z"/></path>
+          <path fill="url(#fw)" fill-opacity=".6"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 0 H1200 V25 C800 60 400 10 0 35Z;M0 0 H1200 V35 C800 10 400 60 0 25Z;M0 0 H1200 V25 C800 60 400 10 0 35Z"/></path>
+          <text x="600" y="92" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-style="italic" fill="#8b949e">«Los datos bien analizados son decisiones bien tomadas.»</text>
+        </svg>
